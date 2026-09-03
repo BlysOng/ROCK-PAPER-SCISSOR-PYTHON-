@@ -1,17 +1,16 @@
-# PROBLEM: ROCK PAPER & SCISSOR GAME!
 import time
 import random
 
-options = ["ROCK", "PAPER", "SCISSOR"]
+options = ["Rock", "Paper", "Scissor"]
 
 def start():
-  for i in range(3, 0, -1):
-    print(i)
-    time.sleep(1)
-    if i == 1:
-      play()
-
-
+    for i in range(3, 0, -1):
+        print()
+        time.sleep(1)
+        if i == 1:
+            play()
+            
+            
 def play():
   while True:
     computer = random.choice(options).lower()
@@ -49,10 +48,10 @@ def play():
     else:
       print("WRONG INPUT")
       print("")
-
-
+      
+      
 game = input("Do you want to play the GAME? (y/n) > ").lower()
-if game == "y" or game == "yes":
+if game == "y" or game == "yes" or game == "YES" or game == "Yes" or game == "yess":
   start()
 else:
   print("OKAY!")
